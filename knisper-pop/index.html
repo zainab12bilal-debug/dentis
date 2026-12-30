@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="nl"><head><meta charset="utf-8"><title>Knisper pop</title>
+<meta name="claude:search" content="Website voor de verzonnen snackbar Knisper, in een felle popstijl. Eén snack per scherm in 3D, tussen reuzenletters, met een kleur die meeverandert. Bezoekers bladeren door friet, kroket, frikandel, burger en milkshake, kiezen een aantal en vullen een bestelling. Ook te vinden als snackbar, frituur, productcarrousel of menukaart.">
+<meta name="viewport" content="width=device-width,initial-scale=1"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&family=Shrikhand&display=swap">
+<style>
+:root{--bg:#5b1fc0;--ink:#fff;--acc:#ffe14a;--accink:#2a0d4f;--head:Shrikhand,Georgia,serif;--line:#ffffff40;--dink:#2a0d4f}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 18px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}p{margin:0;text-wrap:pretty}a{color:inherit}button,input,select{font:inherit;color:inherit}button{cursor:pointer}
+h1,h2,h3{font-family:var(--head);font-weight:400;margin:0;text-wrap:balance}
+:focus-visible{outline:3px solid var(--focus,currentColor);outline-offset:3px}
+.wrap{max-width:1360px;margin-inline:auto;padding-inline:clamp(18px,3.4vw,48px)}.band{padding-block:clamp(56px,7vw,104px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:8px 28px;border:0;border-radius:var(--r,99px);background:var(--acc);color:var(--accink);font-weight:700;text-decoration:none;white-space:nowrap;transition:transform .2s}.btn:hover{transform:translateY(-2px)}.btn:active{transform:scale(.97)}
+.stap{display:inline-flex;align-items:center;gap:6px}.stap button{width:46px;height:46px;border-radius:50%;border:0;background:#0003;font-size:24px;line-height:1}.stap output{min-width:34px;text-align:center;font-weight:700;font-size:22px}
+.tas{position:relative;display:grid;place-items:center;width:50px;height:50px;border-radius:50%;border:0;background:var(--acc);color:var(--accink)}.tas svg{width:22px}.tas b{position:absolute;top:-4px;right:-4px;min-width:23px;height:23px;padding:0 6px;border-radius:99px;background:var(--badge,#fff);color:var(--badgeink,#111);font-size:14px;line-height:23px;text-align:center}.tas b:empty{display:none}
+.kaart{columns:2;column-gap:clamp(28px,5vw,80px)}.kaart section{break-inside:avoid;margin-bottom:34px}.kaart h3{font-size:30px;margin-bottom:6px}
+.rij{display:grid;grid-template-columns:1fr auto auto;gap:14px;align-items:center;padding:9px 0;border-bottom:1px solid var(--line)}.rij b{font-weight:600;display:block;line-height:1.3}.rij small{font-size:15px;opacity:.85}.rij strong{font-weight:600;font-variant-numeric:tabular-nums}.rij button{width:44px;height:44px;border-radius:50%;border:0;background:var(--acc);color:var(--accink);font-size:24px;line-height:1}
+.uren{width:100%;border-collapse:collapse}.uren td{padding:9px 0;border-bottom:1px solid var(--line)}.uren td:last-child{text-align:right;font-weight:600}.uren .nu td{font-weight:800}.uren .nu td:first-child::after{content:" (vandaag)";font-weight:500}
+.twee{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,6vw,100px)}
+dialog{border:0;padding:0;margin:0 0 0 auto;width:min(440px,100vw);height:100dvh;max-height:none;max-width:none;background:var(--dbg,#fff);color:var(--dink,#2a1410);--line:#0002}dialog::backdrop{background:#0009}
+dialog form{display:flex;flex-direction:column;min-height:100%;padding:24px}dialog header{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;padding:0!important;position:static!important}dialog h2{font-size:32px!important}dialog .x{width:46px;height:46px;border:0;border-radius:50%;background:#0001;font-size:22px}
+dialog ul{list-style:none;margin:0 0 auto;padding:0}dialog li{display:grid;grid-template-columns:1fr auto;gap:2px 12px;padding:12px 0;border-bottom:1px solid var(--line)}dialog .stap{grid-column:1/-1}dialog .stap button{background:#0001;width:44px;height:44px}
+dialog .tot{display:flex;justify-content:space-between;font:400 28px var(--head);padding:18px 0 12px}dialog label{font-weight:600;margin-bottom:4px}dialog select,dialog input{min-height:50px;border:2px solid currentColor;border-radius:12px;background:#fff;color:#2a1410;padding:0 12px;margin-bottom:12px;width:100%}dialog .btn:disabled{background:#ddd;color:#555;transform:none;cursor:not-allowed}
+.klein{font-size:14px}#ok{font-weight:600;margin-top:12px}#ok:empty{display:none}
+footer{padding-block:30px}footer .wrap{display:flex;flex-wrap:wrap;gap:8px 30px;justify-content:space-between;align-items:center}
+@media(max-width:820px){.kaart{columns:1}.twee{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+body{color-scheme:light;transition:background .6s}.tas{position:fixed;z-index:9;right:clamp(18px,3.4vw,48px);top:18px;box-shadow:0 0 0 3px #2a0d4f}
+#top{height:max(640px,100svh);max-height:1000px;position:relative;overflow:hidden;display:flex;flex-direction:column}
+#top>header{display:flex;align-items:center;gap:clamp(16px,3vw,44px);padding:22px clamp(18px,3.4vw,48px);position:relative;z-index:6}.logo{font:400 31px var(--head);text-decoration:none}#top>header nav{display:flex;gap:26px;margin-right:auto}#top>header nav a{text-decoration:none;font-weight:600;padding:11px 0}#top>header nav a:hover{text-decoration:underline;text-underline-offset:7px;text-decoration-thickness:3px}
+.podium{position:relative;flex:1}
+.w{position:absolute;font:400 clamp(80px,17.5vw,min(275px,34svh))/.8 var(--head);white-space:nowrap;margin:0;pointer-events:none}
+.w1{left:5%;top:9%;z-index:1;color:#fff}.w2{right:4%;top:47%;z-index:3;color:var(--acc)}
+.prod{position:absolute;z-index:2;left:50%;top:50%;height:min(112%,76vw);aspect-ratio:1;translate:-50% -51%;border:0;background:none;padding:0;transition:transform .55s cubic-bezier(.5,0,.2,1),opacity .4s}.prod img{width:100%;height:100%}
+.prod.uit{transform:translateY(-110%) rotate(-8deg);opacity:0}.prod.klaar{transform:translateY(90%) rotate(8deg);opacity:0;transition:none}
+.prod.tik img{animation:tik .7s}@keyframes tik{20%{transform:scale(1.07,.9)}45%{transform:scale(.94,1.07)}70%{transform:scale(1.03,.97)}}
+.info{position:absolute;z-index:4;right:5%;top:6%;max-width:310px}.info h2{font-size:30px;line-height:1.1}.info p{margin-top:8px;font-weight:500}
+.balk{position:relative;z-index:5;display:grid;grid-template-columns:1fr auto 1fr;gap:20px;align-items:center;padding:14px clamp(18px,3.4vw,48px) 26px}.blad{display:flex;gap:10px;align-items:center}.blad button{width:52px;height:52px;border-radius:50%;border:0;background:#0003;font-size:22px}.blad button:hover,.stap button:hover{background:#0006}.prijs{font:400 48px/1 var(--head);word-spacing:-.2em}.koop{display:flex;gap:18px;justify-content:flex-end;align-items:center}
+#menu .kop{display:flex;flex-wrap:wrap;gap:12px 40px;justify-content:space-between;align-items:end;margin-bottom:34px}#menu h2,#uur h2{font-size:clamp(42px,6vw,84px);line-height:1}
+#menu{background:#0002}.kaart h3{color:var(--acc)}#uur{background:var(--acc);color:var(--accink);--line:#2a0d4f33;--focus:#2a0d4f}#uur p{margin-top:16px;max-width:32em}footer{background:#22093f}
+@media(max-width:820px){#top>header nav{display:none}#top>header .logo{margin-right:auto}.w{font-size:min(24vw,19svh)}.w1{left:4%;top:2%}.w2{right:3%;top:51%}.prod{height:auto;width:min(112vw,62svh);translate:-50% -56%}.info{top:auto;bottom:0;left:18px;right:18px;max-width:none}.info h2{font-size:25px}.info p{font-size:16px;margin-top:2px}.balk{grid-template-columns:1fr auto;gap:12px 14px;padding-bottom:20px}.prijs{font-size:38px;justify-self:end}.koop{grid-column:1/-1;justify-content:space-between}.koop .btn{flex:1}}
+</style></head><body>
+<div id="top"><header><a class="logo" href="#top">Knisper</a><nav aria-label="Hoofdmenu"><a href="#menu">Hele menu</a><a href="#uur">Openingstijden</a></nav><button class="tas" id="tas" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"><path d="M4 8h16l-1.500 13h-13zM8 8a4 4 0 0 1 8 0"/></svg><b id="tel"></b></button></header>
+<div class="podium" role="region" aria-roledescription="carrousel" aria-label="Favorieten"><h1 style="position:absolute;clip-path:inset(50%)">Snackbar Knisper</h1><p class="w w1" id="w1" aria-hidden="true"></p><button class="prod" id="prod" type="button" aria-label="Tik op de snack"><img id="foto" src="img/friet.webp" width="900" height="900" alt=""></button><p class="w w2" id="w2" aria-hidden="true"></p><div class="info" aria-live="polite"><h2 id="nm"></h2><p id="uit"></p></div></div>
+<div class="balk"><div class="blad"><button type="button" id="vorige" aria-label="Vorige snack">←</button><button type="button" id="volgende" aria-label="Volgende snack">→</button></div><span class="prijs" id="prijs"></span><div class="koop"><span class="stap"><button type="button" id="min" aria-label="Eén minder">−</button><output id="aantal">1</output><button type="button" id="plus" aria-label="Eén meer">+</button></span><button class="btn" type="button" id="doe">In je bestelling</button></div></div></div>
+<main><section id="menu" class="band"><div class="wrap"><div class="kop"><h2>De hele kaart</h2><p>Vegetarisch of een allergie? Vraag het aan de balie, dan pakken we de lijst erbij.</p></div><div class="kaart" id="kaart"></div></div></section>
+<section id="uur" class="band"><div class="wrap twee"><div><h2>Kom maar langs</h2><p><strong class="open"></strong></p><p>Marktplein 1, Voorbeeldstad. Je betaalt bij het ophalen, met pin of contant.</p></div><table class="uren" id="uren"></table></div></section></main>
+<footer><div class="wrap"><span class="logo">Knisper</span><span class="klein">Verzonnen snackbar met voorbeeldprijzen en voorbeeldgegevens</span></div></footer>
+<dialog id="mand" aria-labelledby="mandt"><form id="best"><header><h2 id="mandt">Je bestelling</h2><button class="x" type="button" id="dicht" aria-label="Sluiten">✕</button></header><ul id="regels"></ul><div class="tot"><span>Totaal</span><span id="som"></span></div><label for="tijd">Ophalen om</label><select id="tijd"></select><label for="naam">Je naam</label><input id="naam" type="text" autocomplete="given-name" required><button class="btn" id="plaats">Bestelling plaatsen</button><p id="ok" role="status"></p><p class="klein" style="margin-top:10px">Demo: er wordt nog niets verstuurd.</p></form></dialog>
+<script>
+{
+const UREN=[[780,1260],null,[690,1260],[690,1260],[690,1260],[690,1380],[690,1380]];
+const $=i=>document.getElementById(i),eur=c=>(c/100).toLocaleString('nl-NL',{style:'currency',currency:'EUR'}),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+// menukaart: naam, uitleg, prijs in centen
+const MENU={Friet:[['Friet met mayo','Middel, de gewone bak',425],['Friet speciaal','Mayo, curry en verse ui',495],['Friet stoofvlees','Rund, uren gegaard',795],['Kapsalon','Friet, döner, kaas, sla en saus',995]],
+Snacks:[['Kroket','Rundvleesragout en mosterd',245],['Frikandel speciaal','Mayo, curry en verse ui',295],['Kaassoufflé','Vegetarisch',245],['Bitterballen','6 stuks met mosterd',495],['Kipnuggets','6 stuks',425]],
+Burgers:[['Dubbele cheeseburger','Twee keer rund, twee keer kaas',875],['Hamburger','Sla, tomaat en ui',595],['Vegaburger','Met kaas en augurk',695]],
+Drinken:[['Milkshake aardbei','Met slagroom',450],['Cola','Blikje',250],['Water','Flesje',200]]};
+const kaart=()=>{$('kaart').innerHTML=Object.entries(MENU).map(([k,v])=>`<section><h3>${k}</h3>${v.map(m=>`<div class="rij"><div><b>${m[0]}</b><small>${m[1]}</small></div><strong>${eur(m[2])}</strong><button type="button" data-naam="${m[0]}" data-prijs="${m[2]}" aria-label="${m[0]} toevoegen">+</button></div>`).join('')}</section>`).join('')};
+// mandje: naam -> [aantal, prijs]
+let M={};const mand=$('mand'),bewaar=()=>window.claude?.hot?.snapshot?.(()=>({M,naam:$('naam').value}));
+const teken=()=>{const K=Object.keys(M),n=K.reduce((t,k)=>t+M[k][0],0);$('regels').innerHTML=K.length?K.map((k,i)=>`<li><span>${esc(k)}</span><strong>${eur(M[k][0]*M[k][1])}</strong><span class="stap"><button type="button" data-i="${i}" data-d="-1" aria-label="Eén minder">−</button><output>${M[k][0]}</output><button type="button" data-i="${i}" data-d="1" aria-label="Eén meer">+</button></span></li>`).join(''):'<li>Nog leeg. Kies eerst iets lekkers.</li>';
+$('som').textContent=eur(K.reduce((t,k)=>t+M[k][0]*M[k][1],0));$('plaats').disabled=!n;$('tel').textContent=n||'';$('tas').setAttribute('aria-label',`Bestelling openen, ${n} producten`)};
+const erbij=(naam,prijs,n=1)=>{M[naam]=[(M[naam]?.[0]||0)+n,prijs];$('ok').textContent='';teken();bewaar();$('tas').animate?.([{transform:'scale(1)'},{transform:'scale(1.25)'},{transform:'scale(1)'}],{duration:matchMedia('(prefers-reduced-motion:reduce)').matches?0:300})};
+$('regels').onclick=e=>{const b=e.target.closest('[data-i]');if(!b)return;const k=Object.keys(M)[b.dataset.i];M[k][0]+=+b.dataset.d;if(M[k][0]<1)delete M[k];teken();bewaar();($('regels').querySelector(`[data-i="${b.dataset.i}"][data-d="${b.dataset.d}"]`)||$('dicht')).focus()};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-naam]');if(b)erbij(b.dataset.naam,+b.dataset.prijs)});
+$('tas').onclick=()=>mand.showModal();$('dicht').onclick=()=>mand.close();mand.onclick=e=>{if(e.target===mand)mand.close()};$('naam').oninput=bewaar;
+// openingstijden in minuten, 0 = zondag; na middernacht telt door boven 1440
+const DAG=['Zondag','Maandag','Dinsdag','Woensdag','Donderdag','Vrijdag','Zaterdag'],hm=m=>String((m/60|0)%24).padStart(2,'0')+':'+String(m%60).padStart(2,'0');
+const nu=new Date,wd=nu.getDay(),mn=nu.getHours()*60+nu.getMinutes();let dg=wd,mi=mn;const gis=UREN[(wd+6)%7];if(gis&&mn+1440<gis[1]){dg=(wd+6)%7;mi=mn+1440}
+const u=UREN[dg],open=!!u&&mi>=u[0]&&mi<u[1];let sp=0;if(!u||mi>=u[1])do sp++;while(!UREN[(dg+sp)%7]);const od=(dg+sp)%7,wanneer=sp?sp===1?'morgen':DAG[od].toLowerCase():'vandaag';
+$('uren').innerHTML=[1,2,3,4,5,6,0].map(i=>`<tr class="${i===wd?'nu':''}"><td>${DAG[i]}</td><td>${UREN[i]?UREN[i].map(hm).join(' – '):'Gesloten'}</td></tr>`).join('');
+document.querySelectorAll('.open').forEach(o=>o.textContent=open?`Nu open tot ${hm(u[1])}`:`Weer open ${wanneer} om ${hm(UREN[od][0])}`);
+const tijden=[];for(let m=open?Math.ceil((mi+15)/15)*15:UREN[od][0]+15;m<=UREN[od][1]&&tijden.length<16;m+=15)tijden.push(`${m>=1440||dg!==wd?'vannacht':wanneer} ${hm(m)}`);if(!tijden.length)tijden.push(`${dg!==wd?'vannacht':wanneer} ${hm(UREN[od][1])}`);$('tijd').innerHTML=tijden.map(t=>`<option>${t}</option>`).join('');
+$('best').onsubmit=e=>{e.preventDefault();const t=`Dank je, ${$('naam').value.trim()}! Dit zou klaarstaan ${$('tijd').value}. Omdat dit een demo is, is er niets besteld.`;M={};$('naam').value='';teken();$('ok').textContent=t;bewaar()};
+const begin=d=>{if(d?.M)M=d.M;$('naam').value=d?.naam||'';teken()};kaart();const hot=window.claude?.hot;hot?.ready?hot.ready(begin):begin(hot?.data);
+// beeld, woord achter, woord voor, naam op de kaart, zin, kleur
+const P=[['friet','Verse','friet','Friet met mayo','Twee keer gebakken, met een flinke klodder.','#5b1fc0'],['kroket','Hete','kroket','Kroket','Krokante korst, romige ragout, mosterd ernaast.','#c80f62'],['frikandel','Extra','speciaal','Frikandel speciaal','Opengesneden, met mayo, curry en verse ui.','#007a72'],['burger','Dubbel','burger','Dubbele cheeseburger','Twee keer rund en twee keer kaas.','#c93a0a'],['shake','Roze','shake','Milkshake aardbei','Met slagroom, spikkels en een kers.','#1c50cf']];
+const prijsVan=n=>Object.values(MENU).flat().find(m=>m[0]===n)[2];let i=0,n=1,bezig=0;P.forEach(p=>{new Image().src=`img/${p[0]}.webp`});
+const zet=()=>{const p=P[i];$('w1').textContent=p[1];$('w2').textContent=p[2];$('nm').textContent=p[3];$('uit').textContent=p[4];$('foto').src=`img/${p[0]}.webp`;$('foto').alt=p[3];document.body.style.background=p[5];tel()},tel=()=>{$('aantal').textContent=n;$('prijs').textContent=eur(prijsVan(P[i][3])*n)};
+const ga=d=>{const k=++bezig,e=$('prod');i=(i+d+P.length)%P.length;n=1;e.classList.remove('klaar');e.classList.add('uit');setTimeout(()=>{if(k!==bezig)return;zet();e.classList.remove('uit');e.classList.add('klaar');void e.offsetWidth;e.classList.remove('klaar')},matchMedia('(prefers-reduced-motion:reduce)').matches?0:330)};
+$('vorige').onclick=()=>ga(-1);$('volgende').onclick=()=>ga(1);$('min').onclick=()=>{n=Math.max(1,n-1);tel()};$('plus').onclick=()=>{n++;tel()};$('doe').onclick=()=>{erbij(P[i][3],prijsVan(P[i][3]),n);n=1;tel()};
+$('prod').onclick=e=>{const c=e.currentTarget;c.classList.remove('tik');void c.offsetWidth;c.classList.add('tik')};
+let x0=null;$('top').addEventListener('touchstart',e=>{x0=e.touches[0].clientX},{passive:true});$('top').addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-x0;if(Math.abs(d)>50)ga(d<0?1:-1)});
+addEventListener('keydown',e=>{if(mand.open||scrollY>innerHeight/2)return;if(e.key==='ArrowRight')ga(1);if(e.key==='ArrowLeft')ga(-1)});zet();
+}
+</script></body></html>
