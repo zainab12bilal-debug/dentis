@@ -208,7 +208,7 @@ def ik(a, b, l, bend):
 
 
 def worker(feetL, feetR, face, handL, handR, lean=.1, skin="#e0a27c", hair="#3a2418", crouch=0, look=0, hat=True,
-           bottom=("overall", "#0f5468"), upper=("shirt", "#0c3040"), bib=True, hip=None, scale=1, style="short", shoe="#4a2c1c", gloves=True):
+           bottom=("overall", "#0f5468"), upper=("shirt", "#0c3040"), bib=True, hip=None, scale=1, style="short", shoe="#4a2c1c", gloves=True, capc="#ffd21a"):
     """Pose a figurine: feet and hands are world targets, knees and elbows are solved."""
     f = unit(V(face[0], face[1], 0)); r = V(f[1], -f[0], 0); up = V(0, 0, 1)
     fl, fr = V(*feetL), V(*feetR); hl, hr = V(*handL), V(*handR)
@@ -220,7 +220,7 @@ def worker(feetL, feetR, face, handL, handR, lean=.1, skin="#e0a27c", hair="#3a2
     hd = ch + unit(up + f * lean * 1.6) * .28
     body = mat(*bottom, .6); shirt = mat(*upper, .7)
     sk = mat("skin" + skin, skin, .45, .12); boot = mat("boot" + shoe, shoe, .5); glove = mat("glove", "#ffffff", .5) if gloves else sk
-    cap = mat("cap", "#ffd21a", .35, coat=.3); hm = mat("hair" + hair, hair, .7); eye = mat("eye", "#141414", .2)
+    cap = mat("cap" + capc, capc, .35, coat=.3); hm = mat("hair" + hair, hair, .7); eye = mat("eye", "#141414", .2)
     pants, boots, sh, skn, gl = [], [], [], [], []
     for s, ft in ((-1, fl), (1, fr)):
         h = hip + r * s * .085; an = ft + up * .1
