@@ -8,6 +8,7 @@ Demo websites for made-up businesses. Plain HTML, CSS and JavaScript, no build s
 - `knisper-pop/`: the same snack bar, one snack per screen between giant letters
 - `knisper-lagen/`: the same snack bar, a burger that stacks while you scroll and a burger builder
 - `knisper-nacht/`: the same snack bar at night, blue with string lights
+- `lijnlak/`: Dutch house painter; a giant roller recolours the site and visitors try colours on a 3D house
 - `render/`: Blender scripts that made the 3D images
 
 Open `index.html` in any of these folders to view a site.
@@ -26,6 +27,7 @@ python render/snack.py hero OUT_DIR 18 1040 28  # Knisper first screen, 18 frame
 python render/snack.py burger OUT.png 760 48    # one snack
 python render/snack.py lagen OUT_DIR 900 40     # the burger, one image per layer
 python render/snack.py kapsalon OUT.png 1200 48 night  # one snack in evening light
+python render/paint.py house OUT_PREFIX 1200 48  # painter site: house, roller or can, plus a mask of the paintable parts
 python render/items.py brush OUT.png 760 48 # one object or portrait
 ```
 
